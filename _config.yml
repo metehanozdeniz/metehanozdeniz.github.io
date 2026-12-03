@@ -335,6 +335,7 @@ exclude:
   - .sass-cache
   - '*.toml'
   - vendor
+  - node_modules
   - Gemfile
   - Gemfile.lock
 include:
