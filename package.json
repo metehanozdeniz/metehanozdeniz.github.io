@@ -88,5 +88,11 @@
   "homepage": "https://hydejack.com/",
   "engines": {
     "node": ">=11"
+  },
+  "overrides": {
+    "micromatch": "4.0.8",
+    "watchpack-chokidar2": {
+      "chokidar": "3.6.0"
+    }
   }
 }
